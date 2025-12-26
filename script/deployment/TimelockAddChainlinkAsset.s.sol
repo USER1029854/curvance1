@@ -13,7 +13,7 @@ import { console2 } from "forge-std/console2.sol";
 // forge script script/deployment/TimelockAddChainlinkAsset.s.sol:TimelockAddChainlinkAsset --sig "printCalldata()" --rpc-url <RPC>
 contract TimelockAddChainlinkAsset is DeployScript {
 
-    address payable constant TIMELOCK = payable(address(0));
+    address payable constant TIMELOCK = payable(address(0x2677738657F27e1A3591E00AD7E5a78807688C08));
     DAOTimelock constant TIMELOCK_CONTRACT = DAOTimelock(TIMELOCK);
     address constant CHAINLINK_ADAPTOR = 0xACfE3fCcae79445836E03c5359BB96bd352b9C00;
 
